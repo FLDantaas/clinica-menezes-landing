@@ -21,3 +21,10 @@ A página aplica o `CONFIG` ao carregar (textos, links, WhatsApp, SEO básico).
 ## Formulário
 
 Não há backend. O envio monta uma mensagem e abre o WhatsApp (`wa.me`) com o texto preenchido.
+
+## Link público (v1)
+
+- Site no ar: https://clinica-menezes.deed.page/ (hospedagem estática gratuita, sem domínio pago)
+- Código no GitHub (conta pessoal FLDantaas): https://github.com/FLDantaas/clinica-menezes-landing
+
+O GitHub Pages ainda não foi ativado automaticamente (o GitHub exige que o Pages seja ligado uma vez em Settings > Pages > Source: GitHub Actions). Depois disso, a URL https://fldantaas.github.io/clinica-menezes-landing/ também pode ficar no ar, sem custo.
