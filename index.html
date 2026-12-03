@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Odontológica Menezes — Contato</title>
+  <meta name="description" content="Clínica Odontológica Menezes. Fale conosco pelo WhatsApp, telefone ou formulário de contato.">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://fldantaas.github.io/clinica-menezes-landing/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Clínica Odontológica Menezes — Contato">
+  <meta property="og:description" content="Clínica Odontológica Menezes. Fale conosco pelo WhatsApp, telefone ou formulário de contato.">
+  <meta property="og:url" content="https://fldantaas.github.io/clinica-menezes-landing/">
+  <meta property="og:site_name" content="Clínica Odontológica Menezes">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Clínica Odontológica Menezes — Contato">
+  <meta name="twitter:description" content="Clínica Odontológica Menezes. Fale conosco pelo WhatsApp, telefone ou formulário de contato.">
+
+  <!--
+    ============================================================
+    DADOS PARA PREENCHER — altere o objeto CONFIG abaixo.
+    Todos os textos, links, WhatsApp, telefone, endereço,
+    horário e dados de SEO são atualizados a partir deste bloco.
+    ============================================================
+  -->
+  <script>
+    const CONFIG = {
+      nome: "Clínica Odontológica Menezes",
+      frase: "Cuidado odontológico com atenção e clareza.",
+      /* Número do WhatsApp com código do país, apenas dígitos. Ex.: 5513999999999 */
+      whatsappNumero: "5500000000000",
+      /* Número do WhatsApp como deve aparecer na página */
+      whatsappExibicao: "(00) 00000-0000",
+      /* Telefone visível na página */
+      telefoneExibicao: "(00) 00000-0000",
+      /* Telefone no formato internacional para o link tel: */
+      telefoneLink: "+5500000000000",
+      /* Endereço completo da clínica */
+      endereco: "Endereço da clínica",
+      /* Horário de atendimento (texto livre) */
+      horario: "Horário de atendimento",
+      /* URL pública da página (Open Graph e dados estruturados) */
+      urlPublica: "https://fldantaas.github.io/clinica-menezes-landing/"
+    };
+  </script>
+
+  <script type="application/ld+json" id="jsonld-dentist">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Clínica Odontológica Menezes",
+    "url": "https://fldantaas.github.io/clinica-menezes-landing/",
+    "telephone": "+5500000000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Endereço da clínica",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "description": "Horário de atendimento"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --ink: #14323a;
+      --muted: #4a5d62;
+      --teal: #0f766e;
+      --teal-dark: #0b5a54;
+      --aqua: #14b8a6;
+      --aqua-soft: #e7f7f4;
+      --sand: #f6f4ef;
+      --white: #ffffff;
+      --line: #d7e3e1;
+      --whatsapp: #128c7e;
+      --whatsapp-dark: #0e6e63;
+      --shadow: 0 16px 40px rgba(20, 50, 58, 0.08);
+      --radius: 18px;
+      --max: 1080px;
+      --header: 72px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--sand);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg { display: block; max-width: 100%; }
+    a { color: var(--teal-dark); }
+    a:hover { color: var(--teal); }
+
+    :focus-visible {
+      outline: 3px solid var(--aqua);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -40px;
+      background: var(--white);
+      color: var(--ink);
+      padding: 8px 12px;
+      border-radius: 8px;
+      z-index: 1000;
+    }
+    .skip:focus { top: 12px; }
+
+    .wrap {
+      width: min(100% - 32px, var(--max));
+      margin-inline: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--header);
+      background: rgba(246, 244, 239, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(215, 227, 225, 0.8);
+    }
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+      min-width: 0;
+    }
+    .mark {
+      flex: 0 0 auto;
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: var(--teal);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+    }
+    .brand-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    nav { display: flex; align-items: center; gap: 8px; }
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 8px 10px;
+      border-radius: 999px;
+    }
+    nav a:hover { background: var(--aqua-soft); color: var(--teal-dark); }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 48px 0 40px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(800px 320px at 90% -10%, rgba(20, 184, 166, 0.22), transparent 60%),
+        radial-gradient(500px 240px at 0% 100%, rgba(15, 118, 110, 0.16), transparent 55%),
+        linear-gradient(180deg, #eef7f5 0%, var(--sand) 100%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      display: grid;
+      gap: 28px;
+    }
+    .eyebrow {
+      display: inline-block;
+      color: var(--teal-dark);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 6vw, 3.4rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin: 0 0 14px;
+    }
+    .lede {
+      margin: 0 0 28px;
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 32ch;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 20px;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-whatsapp,
+    .btn-whatsapp:hover {
+      background: var(--whatsapp);
+      color: var(--white);
+    }
+    .btn-whatsapp:hover { background: var(--whatsapp-dark); }
+    .btn-secondary,
+    .btn-secondary:hover {
+      background: var(--white);
+      color: var(--ink);
+      box-shadow: inset 0 0 0 1px var(--line);
+    }
+    .btn svg { width: 18px; height: 18px; }
+
+    .hero-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px;
+      border: 1px solid rgba(215, 227, 225, 0.8);
+    }
+    .hero-card h2 {
+      font-size: 1rem;
+      margin: 0 0 14px;
+    }
+    .hero-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .hero-list li {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 10px;
+      align-items: start;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .icon-pill {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--aqua-soft);
+      color: var(--teal-dark);
+      display: grid;
+      place-items: center;
+    }
+    .icon-pill svg { width: 18px; height: 18px; }
+    .hero-list strong { display: block; color: var(--ink); font-size: 0.92rem; }
+
+    section { padding: 28px 0 12px; }
+    .section-title {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+      font-size: clamp(1.6rem, 4vw, 2.1rem);
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+    }
+    .section-intro {
+      margin: 0 0 24px;
+      color: var(--muted);
+      max-width: 62ch;
+    }
+
+    .about-text p { margin: 0 0 14px; font-size: 1.05rem; }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .pill {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .contato-grid {
+      display: grid;
+      gap: 20px;
+    }
+    .info-card, .form-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+    .info-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 16px;
+    }
+    .info-list a { text-decoration: none; color: inherit; }
+    .info-list a:hover .value { color: var(--teal-dark); text-decoration: underline; }
+    .label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--teal-dark);
+      margin-bottom: 2px;
+    }
+    .value { color: var(--ink); font-weight: 600; }
+    .hint { margin: 16px 0 0; color: var(--muted); font-size: 0.92rem; }
+
+    form { display: grid; gap: 14px; }
+    .field { display: grid; gap: 6px; }
+    .field label { font-weight: 700; font-size: 0.92rem; }
+    input, textarea {
+      width: 100%;
+      font: inherit;
+      color: var(--ink);
+      background: var(--sand);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    input:hover, textarea:hover { border-color: #b7ccc9; }
+    input:focus, textarea:focus {
+      outline: 3px solid rgba(20, 184, 166, 0.35);
+      border-color: var(--teal);
+      background: var(--white);
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    .form-note { margin: 0; color: var(--muted); font-size: 0.88rem; }
+    .form-status[hidden] { display: none; }
+    .form-status {
+      margin: 0;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--aqua-soft);
+      color: var(--teal-dark);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding: 28px 0 110px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer p { margin: 0 0 6px; }
+    footer .fine { font-size: 0.82rem; }
+
+    .wa-float {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 60;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--whatsapp);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 24px rgba(18, 140, 126, 0.4);
+      text-decoration: none;
+    }
+    .wa-float:hover { background: var(--whatsapp-dark); color: var(--white); }
+    .wa-float svg { width: 30px; height: 30px; }
+    .wa-float span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+    }
+
+    @media (min-width: 800px) {
+      .hero { padding: 72px 0 56px; }
+      .hero-grid { grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 48px; }
+      .contato-grid { grid-template-columns: 0.9fr 1.1fr; align-items: start; }
+      footer { padding-bottom: 40px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#topo">
+        <span class="mark" aria-hidden="true">M</span>
+        <span class="brand-name" data-bind="nome">Clínica Odontológica Menezes</span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="topo">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Clínica odontológica</p>
+          <h1 data-bind="nome">Clínica Odontológica Menezes</h1>
+          <p class="lede" data-bind="frase">Cuidado odontológico com atenção e clareza.</p>
+          <div class="actions">
+            <a class="btn btn-whatsapp" data-whatsapp-link href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 2.1 17.8L1 23l5.3-1.1A11 11 0 0 0 12 23a11 11 0 0 0 8.5-19.5zM12 21a9 9 0 0 1-4.6-1.3l-.3-.2-3.2.7.7-3.1-.2-.3A9 9 0 1 1 12 21zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.2-.7.9-.9 1-.5.2-.8 0a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.1-.3a.5.5 0 0 0 0-.5L9.4 8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4.1 15 15 0 0 0 1.5.5 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+              Falar no WhatsApp
+            </a>
+            <a class="btn btn-secondary" href="#contato">Ver contato</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Formas de contato">
+          <h2>Como falar com a clínica</h2>
+          <ul class="hero-list">
+            <li>
+              <span class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+              </span>
+              <span><strong>WhatsApp</strong><span data-bind="whatsappExibicao">(00) 00000-0000</span></span>
+            </li>
+            <li>
+              <span class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v2a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h2a2 2 0 0 1 2 1.7c.1.9.3 1.7.6 2.5a2 2 0 0 1-.4 2.1L7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.8.3 1.6.5 2.5.6a2 2 0 0 1 1.7 2z"/></svg>
+              </span>
+              <span><strong>Telefone</strong><span data-bind="telefoneExibicao">(00) 00000-0000</span></span>
+            </li>
+            <li>
+              <span class="icon-pill" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <span><strong>Endereço</strong><span data-bind="endereco">Endereço da clínica</span></span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="wrap">
+        <h2 class="section-title">Sobre a clínica</h2>
+        <div class="about-text">
+          <p>A Clínica Odontológica Menezes existe para cuidar da saúde bucal com atenção, escuta e orientação clara em cada visita.</p>
+          <p>O foco desta página é facilitar o contato: envie uma mensagem, ligue ou venha até o consultório no horário de atendimento.</p>
+        </div>
+        <div class="pills" aria-label="Como atendemos">
+          <span class="pill">Atendimento próximo</span>
+          <span class="pill">Orientação clara</span>
+          <span class="pill">Contato direto</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="wrap">
+        <h2 class="section-title">Contato</h2>
+        <p class="section-intro">Escolha o WhatsApp, o telefone ou envie uma mensagem pelo formulário. O formulário abre o WhatsApp com o texto pronto, sem guardar dados neste site.</p>
+
+        <div class="contato-grid">
+          <div class="info-card">
+            <ul class="info-list">
+              <li>
+                <span class="label">WhatsApp</span>
+                <a class="value" data-whatsapp-link href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">
+                  <span data-bind="whatsappExibicao">(00) 00000-0000</span>
+                </a>
+              </li>
+              <li>
+                <span class="label">Telefone</span>
+                <a class="value" data-tel-link href="tel:+5500000000000">
+                  <span data-bind="telefoneExibicao">(00) 00000-0000</span>
+                </a>
+              </li>
+              <li>
+                <span class="label">Endereço</span>
+                <span class="value" data-bind="endereco">Endereço da clínica</span>
+              </li>
+              <li>
+                <span class="label">Horário</span>
+                <span class="value" data-bind="horario">Horário de atendimento</span>
+              </li>
+            </ul>
+            <p>
+              <a class="btn btn-whatsapp" data-whatsapp-link href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" style="margin-top:16px;width:100%;">
+                Abrir WhatsApp
+              </a>
+            </p>
+          </div>
+
+          <div class="form-card">
+            <form id="form-contato" novalidate>
+              <div class="field">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="80" placeholder="Seu nome">
+              </div>
+              <div class="field">
+                <label for="telefone">Telefone</label>
+                <input id="telefone" name="telefone" type="tel" autocomplete="tel" required maxlength="20" placeholder="(00) 00000-0000" inputmode="tel">
+              </div>
+              <div class="field">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" required maxlength="1000" placeholder="Como podemos ajudar?"></textarea>
+              </div>
+              <p class="form-note">Ao enviar, abrimos uma conversa no WhatsApp com a sua mensagem. Nenhum dado é armazenado nesta página.</p>
+              <p class="form-status" id="form-status" hidden role="status"></p>
+              <button class="btn btn-whatsapp" type="submit">Enviar pelo WhatsApp</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong data-bind="nome">Clínica Odontológica Menezes</strong></p>
+      <p><span data-bind="endereco">Endereço da clínica</span> · <span data-bind="horario">Horário de atendimento</span></p>
+      <p class="fine">Página de contato.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-whatsapp-link href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 2.1 17.8L1 23l5.3-1.1A11 11 0 0 0 12 23a11 11 0 0 0 8.5-19.5zM12 21a9 9 0 0 1-4.6-1.3l-.3-.2-3.2.7.7-3.1-.2-.3A9 9 0 1 1 12 21zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.2-.7.9-.9 1-.5.2-.8 0a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.1-.3a.5.5 0 0 0 0-.5L9.4 8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.3 5.3 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4.1 15 15 0 0 0 1.5.5 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+    <span>Abrir WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const waUrl = "https://wa.me/" + CONFIG.whatsappNumero;
+      const telUrl = "tel:" + CONFIG.telefoneLink;
+
+      document.title = CONFIG.nome + " — Contato";
+      const desc = CONFIG.nome + ". Fale conosco pelo WhatsApp, telefone ou formulário de contato.";
+
+      function setMeta(selector, attr, value) {
+        const el = document.querySelector(selector);
+        if (el) el.setAttribute(attr, value);
+      }
+      setMeta('meta[name="description"]', "content", desc);
+      setMeta('link[rel="canonical"]', "href", CONFIG.urlPublica);
+      setMeta('meta[property="og:title"]', "content", CONFIG.nome + " — Contato");
+      setMeta('meta[property="og:description"]', "content", desc);
+      setMeta('meta[property="og:url"]', "content", CONFIG.urlPublica);
+      setMeta('meta[property="og:site_name"]', "content", CONFIG.nome);
+      setMeta('meta[name="twitter:title"]', "content", CONFIG.nome + " — Contato");
+      setMeta('meta[name="twitter:description"]', "content", desc);
+
+      document.querySelectorAll("[data-bind]").forEach(function (el) {
+        const key = el.getAttribute("data-bind");
+        if (key && CONFIG[key] != null) el.textContent = CONFIG[key];
+      });
+      document.querySelectorAll("[data-whatsapp-link]").forEach(function (el) {
+        el.setAttribute("href", waUrl);
+      });
+      document.querySelectorAll("[data-tel-link]").forEach(function (el) {
+        el.setAttribute("href", telUrl);
+      });
+
+      const jsonld = document.getElementById("jsonld-dentist");
+      if (jsonld) {
+        jsonld.textContent = JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Dentist",
+          "name": CONFIG.nome,
+          "url": CONFIG.urlPublica,
+          "telephone": CONFIG.telefoneLink,
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": CONFIG.endereco,
+            "addressCountry": "BR"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "description": CONFIG.horario
+          }
+        });
+      }
+
+      const form = document.getElementById("form-contato");
+      const status = document.getElementById("form-status");
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const nome = form.nome.value.trim();
+        const telefone = form.telefone.value.trim();
+        const mensagem = form.mensagem.value.trim();
+        if (!nome || !telefone || !mensagem) {
+          status.hidden = false;
+          status.textContent = "Preencha nome, telefone e mensagem para continuar.";
+          if (!nome) form.nome.focus();
+          else if (!telefone) form.telefone.focus();
+          else form.mensagem.focus();
+          return;
+        }
+        const texto = "Olá, meu nome é " + nome + ". Telefone: " + telefone + ". " + mensagem;
+        const url = waUrl + "?text=" + encodeURIComponent(texto);
+        status.hidden = false;
+        status.textContent = "Abrindo o WhatsApp com a sua mensagem…";
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+    })();
+  </script>
+</body>
+</html>
